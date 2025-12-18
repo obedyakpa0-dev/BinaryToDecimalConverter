@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary To Decimal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Binary to Decimal Converter</h1>
+        <p class="subtitle">8-bit Binary (0s and 1s only)</p>
+        <label class="binaryInput">Enter Binary Number</label>
+        <input
+        type="text"
+        id="binaryInput"
+        maxlength="8"
+        placeholder="01010101">
+
+        <div class="buttons">
+            <button onclick="convertBinary()">Convert</button>
+            <button class="clear" onclick="clearAll()">Clear</button>
+        </div>
+
+        <div class="output">
+            <h3>Decimal ouput</h3>
+            <p id="decimalOutput">...</p>
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
